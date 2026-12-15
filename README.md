@@ -14,3 +14,9 @@ The image-analysis code is designed to process microscope images supplied by the
 - `SWdatasets.ipynb` — image data processing
 - `SWgraphs.ipynb` — analysis and visualizations
 - `SWmarkovmodel.ipynb` — Markov chain modeling
+
+## Data and reproducibility
+
+The `data/` folder contains per-image measurements from five treatment conditions. `SWgraphs.ipynb` uses these CSV files to produce plots and statistical comparisons, so that analysis can be run without the original microscope images.
+
+The original microscope images are not included. `SWimageanalysis.ipynb` and `SWdatasets.ipynb` are designed to analyze microscope images supplied by the user; images are needed to rerun image processing or generate new measurement CSVs.
